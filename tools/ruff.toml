@@ -1,0 +1,12 @@
+# RepoDoctor's rules for every scanned repository. The repository's own settings are never used.
+target-version = "py314" # the newest syntax, so that new code is not called a syntax error
+
+[lint]
+select = ["E9", "F", "B", "C901"] # C901 counts only for the score
+ignore = ["B008"] # normal in FastAPI projects
+
+[lint.mccabe]
+max-complexity = 15 # the same as in eslint/run.mjs
+
+[lint.per-file-ignores]
+"__init__.py" = ["F401"]

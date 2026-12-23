@@ -1,0 +1,11 @@
+[project]
+name = "repodoctor-core"
+version = "1.0.0"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 150
+lint.select = ["E9", "F", "B", "I"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
