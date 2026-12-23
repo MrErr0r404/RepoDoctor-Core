@@ -2,7 +2,7 @@
 
 RepoDoctor Core checks a public GitHub repository on your own computer. It downloads one commit, looks for dangerous files, runs six checks and shows a report with a score out of 100. It never runs the code of the repository.
 
-It is a new, smaller version of [RepoDoctor](https://github.com/MrErr0r404/RepoDoctor), written again from its ideas and rules.
+It is a new, smaller version of RepoDoctor, written again from its ideas and rules.
 
 ## Install
 
